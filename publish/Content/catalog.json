@@ -1,0 +1,29 @@
+{
+  "brand": "The Foodie and the Woodie",
+  "products": [
+    {
+      "title": "Wine Red (Bottle) \u2013 The Foodie and The Woodie",
+      "url": "https://madebynaturelb.com/shop/wine-red-jar-the-foodie-and-the-woodie/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/09/Wine-Red-Jar-The-Foodie-and-The-Woodie.jpeg",
+      "price": "25.00",
+      "file": "wine-red-jar-the-foodie-and-the-woodie.jpeg"
+    },
+    {
+      "title": "Honey Black (Jar) \u2013 The Foodie and The Woodie",
+      "url": "https://madebynaturelb.com/shop/honey-black-jar-the-foodie-and-the-woodie/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/09/Honey-Black-Jar-The-Foodie-and-The-Woodie.jpeg",
+      "price": "45.00",
+      "file": "honey-black-jar-the-foodie-and-the-woodie.jpeg"
+    },
+    {
+      "title": "Honey Crystallized (Jar) \u2013 The Foodie and The Woodie",
+      "url": "https://madebynaturelb.com/shop/honey-crystallized-jar-the-foodie-and-the-woodie/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/09/Honey-Crystallized-Jar-The-Foodie-and-The-Woodie.jpeg",
+      "price": "50.00",
+      "file": "honey-crystallized-jar-the-foodie-and-the-woodie.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=the-foodie-and-the-woodie"
+}
