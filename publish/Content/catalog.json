@@ -1,29 +1,71 @@
 {
   "brand": "The Foodie and the Woodie",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=the-foodie-and-the-woodie",
+  "category": "Honey and wine",
+  "tagline": "Two honeys and a red",
+  "intro": "Compare black and crystallized honey alongside a bottle of red wine. Save the ones you want to revisit.",
+  "about": "The Foodie and the Woodie offers wine and honey, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/wine-red-jar-the-foodie-and-the-woodie.jpeg",
+  "story": "/images/honey-black-jar-the-foodie-and-the-woodie.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Wine Red (Bottle) \u2013 The Foodie and The Woodie",
-      "url": "https://madebynaturelb.com/shop/wine-red-jar-the-foodie-and-the-woodie/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/09/Wine-Red-Jar-The-Foodie-and-The-Woodie.jpeg",
-      "price": "25.00",
-      "file": "wine-red-jar-the-foodie-and-the-woodie.jpeg"
+      "id": "wine-red-bottle",
+      "name": "Wine Red (Bottle)",
+      "collection": "Wine",
+      "audience": "Discover",
+      "family": "",
+      "description": "Wine Red (Bottle), from The Foodie and the Woodie. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 25.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/wine-red-jar-the-foodie-and-the-woodie.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/wine-red-jar-the-foodie-and-the-woodie/"
     },
     {
-      "title": "Honey Black (Jar) \u2013 The Foodie and The Woodie",
-      "url": "https://madebynaturelb.com/shop/honey-black-jar-the-foodie-and-the-woodie/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/09/Honey-Black-Jar-The-Foodie-and-The-Woodie.jpeg",
-      "price": "45.00",
-      "file": "honey-black-jar-the-foodie-and-the-woodie.jpeg"
+      "id": "honey-black-jar",
+      "name": "Honey Black (Jar)",
+      "collection": "Honey",
+      "audience": "Discover",
+      "family": "",
+      "description": "Honey Black (Jar), from The Foodie and the Woodie. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 45.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/honey-black-jar-the-foodie-and-the-woodie.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/honey-black-jar-the-foodie-and-the-woodie/"
     },
     {
-      "title": "Honey Crystallized (Jar) \u2013 The Foodie and The Woodie",
-      "url": "https://madebynaturelb.com/shop/honey-crystallized-jar-the-foodie-and-the-woodie/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/09/Honey-Crystallized-Jar-The-Foodie-and-The-Woodie.jpeg",
-      "price": "50.00",
-      "file": "honey-crystallized-jar-the-foodie-and-the-woodie.jpeg"
+      "id": "honey-crystallized-jar",
+      "name": "Honey Crystallized (Jar)",
+      "collection": "Honey",
+      "audience": "Discover",
+      "family": "",
+      "description": "Honey Crystallized (Jar), from The Foodie and the Woodie. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 50.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/honey-crystallized-jar-the-foodie-and-the-woodie.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/honey-crystallized-jar-the-foodie-and-the-woodie/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=the-foodie-and-the-woodie"
+  "services": [],
+  "branches": []
 }
